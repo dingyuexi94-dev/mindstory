@@ -1,0 +1,8 @@
+{
+  "name": "mindstory-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node tests/core.test.js", "start": "node scripts/serve.mjs" },
+  "engines": { "node": ">=20" }
+}

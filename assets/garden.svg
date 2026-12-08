@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 455" width="1200" height="455"><title>An original garden of stepping stones and rippling water</title><defs>
+  <linearGradient id="base" x2="1" y2="1"><stop stop-color="#102e33"/><stop offset="1" stop-color="#294b4a"/></linearGradient>
+  <radialGradient id="water"><stop stop-color="#467c78"/><stop offset="1" stop-color="#173e45"/></radialGradient>
+  <linearGradient id="land" x2="1" y2="1"><stop stop-color="#b2bc91"/><stop offset="1" stop-color="#5c7d6e"/></linearGradient>
+  <linearGradient id="rock" x2=".3" y2="1"><stop stop-color="#e1d8ad"/><stop offset="1" stop-color="#7e9985"/></linearGradient>
+  <pattern id="grain" width="23" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".9" fill="#f3e6b4" opacity=".25"/><circle cx="15" cy="12" r=".56" fill="#f3e6b4" opacity=".34"/></pattern>
+  <g id="reed" fill="none" stroke-linecap="round"><path d="M0 70Q-5 33 12 3M1 69Q12 44 35 30M0 72Q-15 44-29 38" stroke="#b2c2a0" stroke-width="2"/><path d="M12 3q8 8 0 24q-6-10 0-24M35 30q-8 14-19 15q4-11 19-15M-29 38q16 0 21 14q-15-2-21-14" fill="#94ad8d" stroke="#94ad8d"/></g>
+  <g id="leaf"><path d="M0 12Q9-7 29 1Q19 18 0 12Z" fill="#d6b978"/><path d="M-4 15L23 3" stroke="#785f3c" stroke-width="1"/></g>
+</defs><rect width="1200" height="455" fill="url(#base)"/>
+  <path d="M590 0H1200V455H547Q512 397 593 362T622 295Q567 240 647 195T641 112Q565 65 590 0Z" fill="url(#land)"/>
+  <path d="M761 0H1200V455H793Q702 414 780 345Q834 299 739 249Q678 214 753 156Q813 115 762 62Q729 30 761 0Z" fill="url(#water)"/>
+  <path d="M760 0Q727 35 762 62Q814 115 753 156Q679 214 739 249Q835 298 780 345Q703 414 793 455" fill="none" stroke="#add0ad" stroke-width="3" opacity=".68"/>
+  <g fill="none" stroke="#c8d0aa" opacity=".58">
+    <path d="M602 0Q582 59 655 106T659 198Q584 240 634 294T607 372Q543 406 561 455"/>
+    <path d="M615 0Q595 53 667 99T672 203Q603 242 649 290T622 380Q562 413 579 455"/>
+    <path d="M630 0Q611 50 679 94T687 208Q625 244 663 285T638 392Q584 420 596 455"/>
+    <path d="M646 0Q626 49 690 88T704 211Q652 250 678 282T654 401Q610 431 615 455"/>
+    <path d="M661 0Q643 45 702 81T718 214Q676 256 695 281T672 413Q635 434 633 455"/>
+    <path d="M676 0Q664 47 715 76T735 218Q701 256 711 281T689 426Q653 449 653 455"/>
+  </g>
+  <g fill="none" stroke="#92b9aa" opacity=".56">
+    <ellipse cx="1011" cy="180" rx="140" ry="58"/><ellipse cx="1011" cy="180" rx="114" ry="47"/><ellipse cx="1011" cy="180" rx="88" ry="36"/><ellipse cx="1011" cy="180" rx="59" ry="23"/><ellipse cx="1011" cy="180" rx="34" ry="12"/>
+    <ellipse cx="938" cy="364" rx="118" ry="45"/><ellipse cx="938" cy="364" rx="91" ry="34"/><ellipse cx="938" cy="364" rx="62" ry="24"/><ellipse cx="938" cy="364" rx="34" ry="12"/>
+  </g>
+  <path d="M820 62q125-45 270-14m-233 34q94-24 161-17M1014 282q85-37 186-6m-133 21q61-14 133-6M837 411q55 24 131 25" fill="none" stroke="#b7ccaa" opacity=".37"/>
+  <path d="M815 414Q821 355 872 309T871 230Q818 186 871 145T1025 75" fill="none" stroke="#e6ce91" stroke-width="2" stroke-dasharray="2 8" opacity=".75"/>
+  <g fill="#102b2f" opacity=".52">
+    <ellipse cx="826" cy="395" rx="45" ry="22"/><ellipse cx="869" cy="329" rx="49" ry="25"/><ellipse cx="905" cy="270" rx="44" ry="24"/><ellipse cx="869" cy="210" rx="37" ry="22"/><ellipse cx="875" cy="151" rx="42" ry="23"/><ellipse cx="943" cy="109" rx="39" ry="20"/><ellipse cx="1029" cy="83" rx="40" ry="22"/>
+  </g>
+  <g fill="url(#rock)" stroke="#e6dfbb" stroke-opacity=".7" stroke-width="1.5">
+    <path d="M783 393q8-22 47-25q32 0 39 22q-2 20-43 20q-42 2-43-17Z"/>
+    <path d="M820 327q9-24 46-25q49-1 52 23q-9 22-55 24q-35-1-43-22Z"/>
+    <path d="M861 266q9-23 44-22q28-1 41 21q-3 23-39 23q-39-1-46-22Z"/>
+    <path d="M834 207q7-19 37-20q31 1 34 17q-3 18-36 21q-33 0-35-18Z"/>
+    <path d="M832 148q8-21 43-23q34 2 41 21q-7 17-44 20q-36-1-40-18Z"/>
+    <path d="M905 107q11-19 37-20q35-2 38 18q-8 20-43 18q-29 0-32-16Z"/>
+    <path d="M989 80q10-21 42-22q34 3 38 21q-8 20-42 20q-38 0-38-19Z"/>
+  </g>
+  <g opacity=".9"><use href="#reed" x="733" y="271"/><use href="#reed" x="744" y="350" transform="rotate(11 744 350)"/><use href="#reed" x="788" y="92" transform="rotate(-13 788 92)"/><use href="#reed" x="1147" y="324"/><use href="#reed" x="1127" y="335" transform="rotate(-20 1127 335)"/></g>
+  <g><use href="#leaf" x="1041" y="172" transform="rotate(22 1041 172)"/><use href="#leaf" x="958" y="352" transform="rotate(-13 958 352)"/><use href="#leaf" x="688" y="112" transform="rotate(-30 688 112)"/><use href="#leaf" x="1111" y="237" transform="rotate(60 1111 237)"/></g>
+  <rect width="1200" height="455" fill="url(#grain)" opacity=".55"/></svg>

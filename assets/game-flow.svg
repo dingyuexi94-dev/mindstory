@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="415" viewBox="0 0 1050 415" role="img" aria-labelledby="title">
+  <title id="title">Garden flow</title><rect x="1" y="1" width="1048" height="413" rx="19" fill="#f6f4eb" stroke="#ccd9ca" stroke-width="2"/>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0l7 3.5L0 7Z" fill="#476f67"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#173236">
+  <text x="42" y="59" font-size="33" font-family="Georgia, serif">Garden flow</text>
+  <text x="42" y="90" font-size="17" fill="#48605a">Formal chapters follow a fixed order; practice is available from each chapter.</text>
+  <g transform="translate(42 118)"><rect width="300" height="78" rx="12" fill="#18454a"/><text x="17" y="32" font-size="19" font-weight="700" fill="#f6f4eb">Garden map</text><text x="17" y="56" font-size="14" fill="#e3e9db">Choose an available chapter</text></g><path d="M344 157h17" stroke="#476f67" stroke-width="2" marker-end="url(#arrow)"/>
+<g transform="translate(368 118)"><rect width="300" height="78" rx="12" fill="#18454a"/><text x="17" y="32" font-size="19" font-weight="700" fill="#f6f4eb">Instructions</text><text x="17" y="56" font-size="14" fill="#e3e9db">Choose practice or formal play</text></g><path d="M670 157h17" stroke="#476f67" stroke-width="2" marker-end="url(#arrow)"/>
+<g transform="translate(694 118)"><rect width="300" height="78" rx="12" fill="#18454a"/><text x="17" y="32" font-size="19" font-weight="700" fill="#f6f4eb">Present a board</text><text x="17" y="56" font-size="14" fill="#e3e9db">Show cue or encode locations</text></g>
+<g transform="translate(42 250)"><rect width="300" height="78" rx="12" fill="#e2ebde"/><text x="17" y="32" font-size="19" font-weight="700" fill="#173236">Record selections</text><text x="17" y="56" font-size="14" fill="#48605a">End on completion or deadline</text></g>
+<g transform="translate(368 250)"><rect width="300" height="78" rx="12" fill="#e2ebde"/><text x="17" y="32" font-size="19" font-weight="700" fill="#173236">Board feedback</text><text x="17" y="56" font-size="14" fill="#48605a">Continue to the next board</text></g>
+<g transform="translate(694 250)"><rect width="300" height="78" rx="12" fill="#e2ebde"/><text x="17" y="32" font-size="19" font-weight="700" fill="#173236">Session review</text><text x="17" y="56" font-size="14" fill="#48605a">Inspect recorded behavior</text></g>
+  <path d="M844 198v28H192v18" stroke="#476f67" stroke-width="2" fill="none" marker-end="url(#arrow)"/><path d="M344 289h17m309 0h17" stroke="#476f67" stroke-width="2" marker-end="url(#arrow)"/>
+  </g></svg>

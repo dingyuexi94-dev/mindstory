@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MindStory, a local-first interactive garden and behavioral research prototype.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>MindStory — A Journey Through the Garden of Mind</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to workspace</a>
+  <header class="site-header">
+    <a class="wordmark" href="#garden"><img src="assets/favicon.svg" alt="" width="30" height="30"> MindStory</a>
+    <nav aria-label="Workspace">
+      <a href="#garden" data-route="garden" aria-current="page">Garden</a>
+      <a href="#analytics" data-route="analytics">Analytics</a>
+    </nav>
+    <button id="access-button" class="secondary" type="button" aria-expanded="false" aria-controls="access">Accessibility</button>
+  </header>
+  <aside id="access" class="settings outer" hidden aria-label="Accessibility settings">
+    <label><input id="large" type="checkbox"> Large text</label>
+    <label><input id="contrast" type="checkbox"> High contrast</label>
+    <label><input id="motion" type="checkbox"> Reduce motion</label>
+  </aside>
+  <main id="workspace" tabindex="-1">
+    <section id="garden" class="outer">
+      <section class="hero" aria-labelledby="journey-title">
+        <div class="hero-content">
+          <p class="eyebrow">INTERACTION RESEARCH PROTOTYPE</p>
+          <h1 id="journey-title">A Journey Through<br>the Garden of Mind</h1>
+          <p>Play five short garden tasks, then explore what your selections and timing reveal about the interaction.</p>
+          <div class="actions"><button class="primary" id="begin" type="button">Begin journey <span aria-hidden="true">↗</span></button>
+          <button class="hero-secondary" id="hero-practice" type="button">Try a practice round</button></div>
+        </div>
+        <div class="floating-leaves" aria-hidden="true"><i></i><i></i><i></i></div>
+      </section>
+      <section aria-labelledby="map-title" class="map-section">
+        <div class="heading-row"><div><h2 id="map-title">The garden map</h2><p class="muted">Practice is optional. Follow the path from Stillness to Garden Reunion.</p></div>
+          <span id="map-progress" class="progress-label"></span></div>
+        <ol class="chapter-map" id="chapter-map"></ol>
+      </section>
+      <details class="session-settings"><summary>Session setup</summary>
+        <p class="muted">The seed controls the starting layouts. Changing it starts an empty session.</p>
+        <form id="seed-form" class="actions">
+          <label>Layout seed <input id="seed" type="number" required min="0" max="4294967295" step="1"></label>
+          <button class="secondary" type="submit">Start with seed</button>
+        </form>
+      </details>
+    </section>
+    <section id="task" class="outer task-shell" hidden aria-label="Garden task"></section>
+    <section id="analytics" class="outer analytics" hidden>
+      <div class="heading-row"><div><p class="eyebrow">SESSION REVIEW</p><h1>Behavioral analytics</h1>
+        <p class="muted">Explore recorded selections, response times and task conditions.</p></div>
+        <a class="secondary" href="#garden">Back to garden</a></div>
+      <div class="review-bar">
+        <label>Session <select id="review-session"></select></label>
+        <label><input id="save-history" type="checkbox"> Save this session on this browser</label>
+        <button id="clear-history" class="secondary" type="button">Clear saved history</button>
+      </div>
+      <p id="storage-status" class="muted" role="status"></p>
+      <div id="dashboard"></div>
+    </section>
+  </main>
+  <footer class="outer site-footer"><span>MindStory</span><p>Research prototype. No clinical validation, diagnosis, risk scores or medical advice.</p></footer>
+</body>
+</html>

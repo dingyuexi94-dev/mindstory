@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="426" viewBox="0 0 1060 426" role="img" aria-labelledby="title">
+  <title id="title">Local data flow</title>
+  <rect x="1" y="1" width="1058" height="424" rx="20" fill="#f6f4eb" stroke="#ccd9ca" stroke-width="2"/>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0l7 3.5L0 7Z" fill="#476f67"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#173236">
+    <text x="42" y="60" font-family="Georgia, serif" font-size="34">Local data flow</text>
+    <text x="42" y="92" font-size="17" fill="#48605a">Session memory feeds analysis and export. Saving history is opt-in.</text>
+    <rect x="42" y="132" width="285" height="82" rx="12" fill="#18454a"/>
+    <text x="62" y="165" font-size="21" font-weight="700" fill="#f6f4eb">Browser input</text>
+    <text x="62" y="192" font-size="15" fill="#e3e9db">Pointer, keyboard, focus and layout</text>
+    <rect x="384" y="132" width="330" height="82" rx="12" fill="#18454a"/>
+    <text x="404" y="165" font-size="21" font-weight="700" fill="#f6f4eb">Session event log</text>
+    <text x="404" y="192" font-size="15" fill="#e3e9db">Anonymous ID, relative clock and conditions</text>
+    <path d="M334 173H373M549 219V267H185V295M549 267H526V295M549 267H868V295" fill="none" stroke="#476f67" stroke-width="2"/>
+    <path d="M363 173H373M185 284V295M526 284V295M868 284V295" fill="none" stroke="#476f67" stroke-width="2" marker-end="url(#arrow)"/>
+    <g transform="translate(42 306)"><rect width="285" height="77" rx="12" fill="#e2ebde"/><text x="17" y="30" font-size="19" font-weight="700">Dashboard</text><text x="17" y="55" font-size="14" fill="#48605a">Valid formal trials drive summaries</text></g>
+    <g transform="translate(384 306)"><rect width="285" height="77" rx="12" fill="#e2ebde"/><text x="17" y="30" font-size="19" font-weight="700">CSV download</text><text x="17" y="55" font-size="14" fill="#48605a">Event log and formal aggregates</text></g>
+    <g transform="translate(726 306)"><rect width="285" height="77" rx="12" fill="#e2ebde"/><text x="17" y="30" font-size="19" font-weight="700">Optional browser history</text><text x="17" y="55" font-size="14" fill="#48605a">Session snapshots with opt-in</text></g>
+  </g>
+</svg>
