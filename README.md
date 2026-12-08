@@ -1,5 +1,5 @@
 ![MindStory project banner](assets/banner.svg)
-
+[![Play MindStory](https://img.shields.io/badge/Play-MindStory-477E70?style=for-the-badge)](https://dingyuexi94-dev.github.io/mindstory/)
 # MindStory 2.0
 
 **A Journey Through the Garden of Mind** is a local-first browser research prototype for studying how people interact with short game tasks. It builds on the original garden design through independently implemented tasks, stimuli, visuals, and metrics.
